@@ -1,0 +1,61 @@
+{
+  "n_evaluated": 9046,
+  "num_samples": 5,
+  "steps": 200,
+  "eta": 15.0,
+  "ode_method": "euler",
+  "matcher": {
+    "stol": 0.5,
+    "angle_tol": 10.0,
+    "ltol": 0.3
+  },
+  "structural_validity_1_pct": 93.0,
+  "match_rate_1_pct": 35.52,
+  "rmse_1": 0.28734,
+  "rmse_1_median": 0.34716,
+  "match_rate_5_pct": 60.21,
+  "rmse_5": 0.22028,
+  "lattice_length_mae_A": 0.5644,
+  "lattice_angle_mae_deg": 7.959,
+  "gen_seconds": 625.85,
+  "eval_seconds": 57.1,
+  "by_atom_count": {
+    "1-4": {
+      "count": 1852,
+      "match_rate_1_pct": 70.25,
+      "rmse_1": 0.26118,
+      "match_rate_5_pct": 88.28,
+      "rmse_5": 0.12596
+    },
+    "5-8": {
+      "count": 2085,
+      "match_rate_1_pct": 43.65,
+      "rmse_1": 0.27517,
+      "match_rate_5_pct": 72.9,
+      "rmse_5": 0.20264
+    },
+    "9-12": {
+      "count": 2193,
+      "match_rate_1_pct": 25.9,
+      "rmse_1": 0.31014,
+      "match_rate_5_pct": 57.59,
+      "rmse_5": 0.26581
+    },
+    "13-16": {
+      "count": 1495,
+      "match_rate_1_pct": 17.53,
+      "rmse_1": 0.37471,
+      "match_rate_5_pct": 39.8,
+      "rmse_5": 0.35265
+    },
+    "17-20": {
+      "count": 1421,
+      "match_rate_1_pct": 12.1,
+      "rmse_1": 0.34117,
+      "match_rate_5_pct": 30.54,
+      "rmse_5": 0.32348
+    }
+  },
+  "checkpoint_epoch": 90,
+  "checkpoint_val_loss": 1.279471
+}

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ThSiRu2C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83737111
+_cell_length_b   5.93038654
+_cell_length_c   7.36384106
+_cell_angle_alpha   89.72057343
+_cell_angle_beta   89.92120361
+_cell_angle_gamma   108.15731049
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ThSiRu2C
+_chemical_formula_sum   'Th2 Si2 Ru4 C2'
+_cell_volume   159.23227928
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Th  Th0  1  0.69915944  0.85905313  0.64427507  1
+  Th  Th1  1  0.86590278  0.15063003  0.26129338  1
+  Si  Si2  1  0.98394227  0.43763688  0.67815083  1
+  Si  Si3  1  0.58655214  0.57200044  0.24145754  1
+  Ru  Ru4  1  0.43944255  0.32889560  0.49948788  1
+  Ru  Ru5  1  0.11748207  0.66680884  0.39748961  1
+  Ru  Ru6  1  0.11434428  0.66824651  0.04799623  1
+  Ru  Ru7  1  0.45335171  0.32536855  0.90226841  1
+  C  C8  1  0.27671450  0.01274836  0.95229411  1
+  C  C9  1  0.30243522  0.01130831  0.48611900  1

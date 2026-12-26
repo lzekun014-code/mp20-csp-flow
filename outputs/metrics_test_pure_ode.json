@@ -1,0 +1,49 @@
+{
+  "n_evaluated": 9046,
+  "num_samples": 1,
+  "steps": 100,
+  "eta": 0.0,
+  "ode_method": "euler",
+  "matcher": {
+    "stol": 0.5,
+    "angle_tol": 10.0,
+    "ltol": 0.3
+  },
+  "structural_validity_1_pct": 99.05,
+  "match_rate_1_pct": 28.01,
+  "rmse_1": 0.33463,
+  "rmse_1_median": 0.38882,
+  "lattice_length_mae_A": 0.5735,
+  "lattice_angle_mae_deg": 8.25,
+  "gen_seconds": 63.04,
+  "eval_seconds": 15.11,
+  "by_atom_count": {
+    "1-4": {
+      "count": 1852,
+      "match_rate_1_pct": 69.82,
+      "rmse_1": 0.27323
+    },
+    "5-8": {
+      "count": 2085,
+      "match_rate_1_pct": 39.76,
+      "rmse_1": 0.37717
+    },
+    "9-12": {
+      "count": 2193,
+      "match_rate_1_pct": 13.73,
+      "rmse_1": 0.43375
+    },
+    "13-16": {
+      "count": 1495,
+      "match_rate_1_pct": 6.22,
+      "rmse_1": 0.46295
+    },
+    "17-20": {
+      "count": 1421,
+      "match_rate_1_pct": 1.27,
+      "rmse_1": 0.46639
+    }
+  },
+  "checkpoint_epoch": 90,
+  "checkpoint_val_loss": 1.279471
+}

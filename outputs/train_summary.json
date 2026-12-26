@@ -1,0 +1,17 @@
+{
+  "n_params": 8483263,
+  "epochs": 250,
+  "best_val_loss": 1.2794709205627441,
+  "total_train_seconds": 1449.65,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "model_cfg": {
+    "hidden_dim": 256,
+    "edge_dim": 128,
+    "num_layers": 6,
+    "num_heads": 8,
+    "num_freqs": 16,
+    "num_rbf": 24,
+    "max_z": 104
+  }
+}

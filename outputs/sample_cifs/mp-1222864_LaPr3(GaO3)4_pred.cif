@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LaPr3(GaO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52225971
+_cell_length_b   5.56492949
+_cell_length_c   7.84933996
+_cell_angle_alpha   89.83472443
+_cell_angle_beta   89.99407959
+_cell_angle_gamma   90.34459686
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaPr3(GaO3)4
+_chemical_formula_sum   'La1 Pr3 Ga4 O12'
+_cell_volume   241.21258766
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.94264984  0.70107365  0.89941669  1
+  Pr  Pr1  1  0.46127418  0.15318771  0.90084946  1
+  Pr  Pr2  1  0.92805630  0.73585480  0.47474453  1
+  Pr  Pr3  1  0.46120763  0.12715152  0.47461843  1
+  Ga  Ga4  1  0.93901128  0.10922021  0.17347874  1
+  Ga  Ga5  1  0.45997572  0.71668226  0.73893309  1
+  Ga  Ga6  1  0.93657953  0.12589814  0.71102357  1
+  Ga  Ga7  1  0.48072264  0.72697699  0.15766388  1
+  O  O8  1  0.23388514  0.45143503  0.70427859  1
+  O  O9  1  0.22180973  0.43306676  0.22097683  1
+  O  O10  1  0.96538848  0.18809232  0.47201982  1
+  O  O11  1  0.44867307  0.64462155  0.46148238  1
+  O  O12  1  0.17994443  0.93480325  0.21297966  1
+  O  O13  1  0.19996309  0.91558802  0.69897449  1
+  O  O14  1  0.71551847  0.91725171  0.69550413  1
+  O  O15  1  0.70924860  0.92460632  0.18872514  1
+  O  O16  1  0.67297238  0.46287698  0.17785847  1
+  O  O17  1  0.96759409  0.18101391  0.94133192  1
+  O  O18  1  0.68980139  0.43498307  0.69497538  1
+  O  O19  1  0.44794661  0.67788059  0.94306654  1

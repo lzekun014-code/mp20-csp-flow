@@ -1,0 +1,122 @@
+[
+  {
+    "label": "Euler 20, eta=0",
+    "steps": 20,
+    "eta": 0.0,
+    "method": "euler",
+    "validity_1_pct": 98.8,
+    "match_rate_1_pct": 29.0,
+    "rmse_1": 0.3445,
+    "gen_seconds": 2.65
+  },
+  {
+    "label": "Euler 50, eta=0",
+    "steps": 50,
+    "eta": 0.0,
+    "method": "euler",
+    "validity_1_pct": 98.7,
+    "match_rate_1_pct": 29.4,
+    "rmse_1": 0.34126,
+    "gen_seconds": 3.63
+  },
+  {
+    "label": "Euler 100, eta=0",
+    "steps": 100,
+    "eta": 0.0,
+    "method": "euler",
+    "validity_1_pct": 98.9,
+    "match_rate_1_pct": 29.4,
+    "rmse_1": 0.34019,
+    "gen_seconds": 7.32
+  },
+  {
+    "label": "Euler 100, eta=2",
+    "steps": 100,
+    "eta": 2.0,
+    "method": "euler",
+    "validity_1_pct": 96.9,
+    "match_rate_1_pct": 31.9,
+    "rmse_1": 0.29937,
+    "gen_seconds": 7.2
+  },
+  {
+    "label": "Euler 100, eta=5",
+    "steps": 100,
+    "eta": 5.0,
+    "method": "euler",
+    "validity_1_pct": 94.3,
+    "match_rate_1_pct": 33.2,
+    "rmse_1": 0.28249,
+    "gen_seconds": 7.29
+  },
+  {
+    "label": "Euler 100, eta=8",
+    "steps": 100,
+    "eta": 8.0,
+    "method": "euler",
+    "validity_1_pct": 93.7,
+    "match_rate_1_pct": 35.7,
+    "rmse_1": 0.28876,
+    "gen_seconds": 7.15
+  },
+  {
+    "label": "Heun 50, eta=5",
+    "steps": 50,
+    "eta": 5.0,
+    "method": "heun",
+    "validity_1_pct": 93.9,
+    "match_rate_1_pct": 33.8,
+    "rmse_1": 0.31592,
+    "gen_seconds": 7.28
+  },
+  {
+    "label": "Euler 200, eta=8",
+    "steps": 200,
+    "eta": 8.0,
+    "method": "euler",
+    "validity_1_pct": 94.0,
+    "match_rate_1_pct": 35.4,
+    "rmse_1": 0.27275,
+    "gen_seconds": 14.38
+  },
+  {
+    "label": "Euler 200, eta=10",
+    "steps": 200,
+    "eta": 10.0,
+    "method": "euler",
+    "validity_1_pct": 94.5,
+    "match_rate_1_pct": 36.4,
+    "rmse_1": 0.27067,
+    "gen_seconds": 13.75
+  },
+  {
+    "label": "Euler 200, eta=12",
+    "steps": 200,
+    "eta": 12.0,
+    "method": "euler",
+    "validity_1_pct": 93.9,
+    "match_rate_1_pct": 36.2,
+    "rmse_1": 0.27235,
+    "gen_seconds": 13.98
+  },
+  {
+    "label": "Euler 200, eta=15",
+    "steps": 200,
+    "eta": 15.0,
+    "method": "euler",
+    "validity_1_pct": 93.2,
+    "match_rate_1_pct": 38.1,
+    "rmse_1": 0.28312,
+    "gen_seconds": 13.78
+  },
+  {
+    "label": "Euler 300, eta=12",
+    "steps": 300,
+    "eta": 12.0,
+    "method": "euler",
+    "validity_1_pct": 94.1,
+    "match_rate_1_pct": 35.8,
+    "rmse_1": 0.26635,
+    "gen_seconds": 20.57
+  }
+]

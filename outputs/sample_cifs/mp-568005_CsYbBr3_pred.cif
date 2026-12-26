@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CsYbBr3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61189127
+_cell_length_b   5.58810520
+_cell_length_c   5.62295198
+_cell_angle_alpha   90.37965393
+_cell_angle_beta   90.01635742
+_cell_angle_gamma   89.71973419
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsYbBr3
+_chemical_formula_sum   'Cs1 Yb1 Br3'
+_cell_volume   176.32888145
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.85732007  0.32489893  0.76689363  1
+  Yb  Yb1  1  0.33260638  0.80251521  0.28741729  1
+  Br  Br2  1  0.30512208  0.79182452  0.75129640  1
+  Br  Br3  1  0.85250974  0.78131801  0.28180379  1
+  Br  Br4  1  0.33486843  0.31217325  0.25520641  1

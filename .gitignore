@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/mp_20/
+data/cache/
+data/*.zip
+checkpoints/*.pt
+outputs/per_crystal_*.csv
+*.log
